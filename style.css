@@ -1,0 +1,253 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    overflow: hidden;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #71b7e6, #9b59b6);
+}
+.main{
+    height: 50%;
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #e671cf, #6b5cca);
+    gap: 20px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    padding: 20px;
+
+    position: relative;
+    overflow: hidden;
+    transition: 0.5s;
+
+}
+.main:hover{
+    width: 43%;
+    height: 52%;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+    transition: 0.5s;
+    cursor: pointer;
+
+}
+.main h1{
+    color: #fff;
+    font-size: 36px;
+    font-weight: bold;
+    text-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.input-section{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+#taskInput{
+    height: 40px;
+    width: 50%;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    padding: 0 20px;
+    font-size: 16px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: 0.3s;
+
+}
+#taskInput:focus{
+    width: 65%;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+#addTaskBtn{
+    height: 40px;
+    width: 80px;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    background: #fff;
+    color: #333;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+#addTaskBtn:hover{
+    background: #333;
+    color: #fff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+#taskList{
+    list-style: none;
+    width: 60%;
+    max-height: 200px;
+    overflow-y: auto;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    box-shadow: inset 0 5px 15px rgba(0,0,0,0.1);
+}
+#taskList li{
+    padding: 10px;
+    margin: 10px 0;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 18px;
+    color: #fff;
+    position: relative;
+}
+#taskList li span{
+    color: #fff;
+    font-size: 20px;
+    cursor: pointer;
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+#taskList li span:hover{
+    color: #ff0000;
+}
+#taskList li.completed{
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+#taskList li.completed span{
+    color: #00ff00;
+}
+#taskList li.completed span:hover{
+    color: #008000;
+}
+::-webkit-scrollbar{
+    width: 5px;
+}
+::-webkit-scrollbar-thumb{
+    background: rgba(0,0,0,0.2);
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover{
+    background: rgba(0,0,0,0.4);
+}
+::-webkit-scrollbar-track{
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+}
+#taskList li:hover{
+    background: rgba(255, 255, 255, 0.4);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+#taskList li span:hover{
+    transform: scale(1.2);
+    transition: 0.3s;
+}
+#taskList li span:active{
+    transform: scale(1);
+    transition: 0.1s;
+}
+#taskList li:hover span{
+    color: #ff0000;
+    transition: 0.3s;
+}
+#taskList li.completed:hover span{
+    color: #00ff00;
+    transition: 0.3s;
+}
+#taskList li.completed:hover{
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+#taskList li.completed span:hover{
+    color: #008000;
+    transition: 0.3s;
+}
+#taskList li.completed span:active{
+    transform: scale(1);
+    transition: 0.1s;
+}
+#taskList li span:active{
+    transform: scale(1);
+    transition: 0.1s;
+}
+#taskList li span{
+    color: #fff;
+    font-size: 20px;
+    cursor: pointer;
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+#taskList li span:hover{
+    color: #ff0000;
+
+}
+#taskList li span:active{
+    transform: scale(1);
+    transition: 0.1s;
+}
+#taskList li:hover span{
+    color: #ff0000;
+    transition: 0.3s;
+}
+#taskList li.completed:hover span{
+    color: #00ff00;
+    transition: 0.3s;
+}
+#taskList li.completed:hover{
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+#taskList li.completed span:hover{
+    color: #008000;
+    transition: 0.3s;
+}
+#taskList li.completed span:active{
+    transform: scale(1);
+    transition: 0.1s;
+}
+#taskList li span:active{
+    transform: scale(1);
+    transition: 0.1s;
+}
+.editBtn, .deleteBtn{
+    margin-left: 10px;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+.editBtn{
+    background: #4CAF50;
+    color: white;
+}
+.editBtn:hover{
+    background: #45a049;
+}
+.deleteBtn{
+    background: #f44336;
+    color: white;
+}
